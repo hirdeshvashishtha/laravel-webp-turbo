@@ -20,3 +20,7 @@ php artisan vendor:publish --tag="webp-turbo-config"
 @webp('images/products/item.jpg', 'Product Image', false, 'product-card-img')
 @webp('images/banners/hero.png', 'Enterprise Banner', true, 'w-full hero-banner')
 ```
+
+## Development checks
+
+GitHub Actions checks Composer metadata, PHP syntax, dependency advisories and service provider autoloading. These checks do not verify image conversion. Test JPEG/PNG conversion, fallback markup and cache invalidation in a Laravel application with the required image extensions before deployment.
