@@ -24,3 +24,7 @@ php artisan vendor:publish --tag="webp-turbo-config"
 ## Development checks
 
 GitHub Actions checks Composer metadata, PHP syntax, dependency advisories and service provider autoloading. These checks do not verify image conversion. Test JPEG/PNG conversion, fallback markup and cache invalidation in a Laravel application with the required image extensions before deployment.
+
+## Development
+
+Run `composer install`, then `php vendor/bin/pest` and `php vendor/bin/phpstan analyse`. Conversion tests require GD with WebP support. CI checks PHP 8.2 and 8.3.
